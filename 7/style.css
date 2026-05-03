@@ -1,0 +1,16 @@
+body {
+    font-family: sans-serif;
+}
+
+p {
+    font-size: 20px;
+    line-height: 30px;
+}
+.key {
+    font-family: monospace;
+    background-color: #f3f3f3;
+    border: 1px solid darkgray;
+    border-radius: 3px;
+    padding: 5px;
+
+}

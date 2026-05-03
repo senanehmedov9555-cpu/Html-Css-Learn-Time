@@ -1,0 +1,51 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+}
+
+h1{
+    font-weight: 900;
+    margin-left: 10px;
+}
+
+p {
+    font-size: 14px;
+}
+
+h2 {
+    color: #fff;
+    font-weight: 900;
+}
+
+a {
+    color: mediumblue;
+    text-decoration: none;
+    border-bottom: 1px dotted navy;
+}
+
+.container {
+    width: 870px;
+}
+.description {
+    background-image: url("/uploads/2022/10/bg_0_1665027717.jpg");
+    background-size: cover;
+    padding: 130px 0 60px 10px;
+    width: 400px;
+    float: left;
+}
+
+.description p {
+    color: #fff;
+    width: 250px;
+}
+
+.ad {
+    width: 350px;
+    padding: 30px;
+    background-color: gold;
+    float: right;
+}
+
+.ad a{
+    color: black;
+}

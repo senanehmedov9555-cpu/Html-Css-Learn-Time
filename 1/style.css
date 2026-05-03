@@ -1,0 +1,12 @@
+body {
+    font-family: sans-serif;
+    
+}
+.home_robot{
+    background-color: lightblue;
+    border-radius: 30px;
+    padding: 20px;
+}
+.basliq{
+    border-bottom: 3px dashed navy;
+}
